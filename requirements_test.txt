@@ -6,9 +6,9 @@
 pytest-homeassistant-custom-component==0.13.375
 
 # Linting, matching .pre-commit-config.yaml
-mypy==2.4.1
-prek==0.5.10
-pylint==4.1.3
+mypy==2.5.0
+prek==0.6.2
+pylint==4.2.1
 pylint-per-file-ignores==4.0.0
 # Home Assistant's pylint plugins are not published to PyPI; install them from core.
 pylint-home-assistant @ git+https://github.com/home-assistant/core.git@dev#subdirectory=packages/pylint-home-assistant
