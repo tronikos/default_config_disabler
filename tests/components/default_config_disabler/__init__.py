@@ -5,7 +5,7 @@ from pathlib import Path
 from homeassistant.config import YAML_CONFIG_FILE
 from homeassistant.core import HomeAssistant
 
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 
 def configuration_yaml(hass: HomeAssistant) -> Path:

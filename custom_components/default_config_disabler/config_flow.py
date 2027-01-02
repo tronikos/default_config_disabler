@@ -2,7 +2,7 @@
 
 from typing import Any, override
 
-import voluptuous as vol
+import probatio
 
 from homeassistant import config_entries
 from homeassistant.config_entries import ConfigFlowResult
@@ -26,7 +26,7 @@ class ConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         if user_input is not None:
             return self.async_create_entry(title=NAME, data=user_input)
 
-        return self.async_show_form(step_id="user", data_schema=vol.Schema({}))
+        return self.async_show_form(step_id="user", data_schema=probatio.Schema({}))
 
     @staticmethod
     @callback
@@ -55,9 +55,9 @@ class OptionsFlowHandler(config_entries.OptionsFlow):
         selected_components = [c for c in selected_components if c in components]
         return self.async_show_form(
             step_id="init",
-            data_schema=vol.Schema(
+            data_schema=probatio.Schema(
                 {
-                    vol.Optional(
+                    probatio.Optional(
                         CONF_COMPONENTS_TO_DISABLE,
                         default=selected_components,
                     ): cv.multi_select(components),

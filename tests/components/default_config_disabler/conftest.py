@@ -12,7 +12,7 @@ from homeassistant.core import HomeAssistant
 
 from . import configuration_yaml
 
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 # A stand-in for the dependencies of core's default_config manifest. Using a
 # fixed list keeps the tests from changing meaning every time core adds one.
@@ -26,11 +26,6 @@ frontend:
 """
 
 DISABLED_YAML = ENABLED_YAML.replace("default_config:", "# default_config:")
-
-
-@pytest.fixture(autouse=True)
-def auto_enable_custom_integrations(enable_custom_integrations: None) -> None:
-    """Load the integration from custom_components rather than from core."""
 
 
 @pytest.fixture(autouse=True)

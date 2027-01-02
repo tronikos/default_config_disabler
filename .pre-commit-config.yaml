@@ -5,7 +5,7 @@
 
 # mypy and pylint need Home Assistant (and core's pylint plugins) importable, so
 # they run through script/run-in-env.sh against the .venv-test virtualenv that
-# requirements_test.txt creates. pre-commit.ci has no such virtualenv and cannot
+# requirements_lint.txt creates. pre-commit.ci has no such virtualenv and cannot
 # install one, so skip them there; the "Lint and test" workflow still runs the
 # full hook set, these two included.
 ci:

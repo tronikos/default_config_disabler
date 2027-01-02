@@ -15,11 +15,8 @@ from homeassistant.setup import async_setup_component
 
 from . import setup_integration
 
-from pytest_homeassistant_custom_component.common import (
-    MockConfigEntry,
-    async_mock_service,
-)
-from pytest_homeassistant_custom_component.typing import ClientSessionGenerator
+from pytest_homeassistant.common import MockConfigEntry, async_mock_service
+from pytest_homeassistant.typing import ClientSessionGenerator
 
 ISSUE_ID = "restart_required"
 

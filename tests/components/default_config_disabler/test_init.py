@@ -17,7 +17,7 @@ from homeassistant.setup import async_setup_component
 from . import setup_integration
 from .conftest import DEFAULT_CONFIG_COMPONENTS, DISABLED_YAML, ENABLED_YAML
 
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 ISSUE_ID = "restart_required"
 

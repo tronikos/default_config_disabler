@@ -15,7 +15,7 @@ from homeassistant.data_entry_flow import FlowResultType
 from . import setup_integration
 from .conftest import DEFAULT_CONFIG_COMPONENTS
 
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 
 async def test_user_flow_creates_the_entry(
